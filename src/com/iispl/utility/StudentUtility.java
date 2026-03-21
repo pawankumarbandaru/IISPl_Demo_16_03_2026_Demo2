@@ -18,6 +18,10 @@ public class StudentUtility {
 		
 		System.out.println("Choose the way to sort");
 		System.out.println("1. By name");
+		System.out.println("Choose the way to sort");
+		System.out.println("1. By Surname");
+		System.out.println("Choose the way to sort");
+		System.out.println("1. By Lastname");
 		Collections.sort(studentList, (s1,s2) -> s1.getSname().compareTo(s2.getSname()));
 		studentList.forEach(s -> System.out.println(s.getSname()));
 		
